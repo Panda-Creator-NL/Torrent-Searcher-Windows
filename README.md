@@ -1,7 +1,7 @@
 # ✨ Torrent Searcher for Windows
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.0.0-brightgreen?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.2.1-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-28-6f42c1?style=for-the-badge)
 ![Creator](https://img.shields.io/badge/Created%20by-Panda--Creator-black?style=for-the-badge)
 
@@ -15,6 +15,7 @@ A fast, standalone Windows desktop application for searching movies, TV shows, g
 - **Smart Relevance Ranking** – Automatically filters out unrelated results using token matching and labels matches with clear relevance badges (`⭐ High`, `🎯 Good`, `📌 Normal`).
 - **Advanced Multi-Filtering** – Narrow down results directly next to the search bar by:
   - **Category** – Movies, Series, Games, Software, Music, Books & Comics, XXX, and Other.
+  - **Website** – Automatically loads all active torrent sites on startup with live result counts per source, letting you filter by a specific website before or after searching.
   - **Quality** – 4K / 2160p, 1080p Full HD, 720p HD, 480p / SD, BluRay / Remux, WEB-DL / WEBRip, and CAM / TS.
   - **Date Added** – Today, Last 7 days, or Last 30 days.
   - **Release Year** – Any year from 1900 to 2026.
